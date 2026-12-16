@@ -1,0 +1,16 @@
+{
+  "name": "tourbiere",
+  "version": "1.0.0",
+  "description": "Jeu d'horreur asymétrique 1 contre 4 dans le navigateur (Three.js), avec bots et multijoueur Socket.io",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
